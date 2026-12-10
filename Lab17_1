@@ -1,0 +1,45 @@
+# Lab 17.1 — CI/CD Pipelines Analysis
+
+## 1. The Value of CI/CD
+
+I think the most important business reason for implementing a CI/CD pipeline is improving the reliability of software releases. Automating repetitive tasks reduces human error and allows developers to spend more time building features rather than manually testing and deploying applications.
+
+This also benefits the customer because updates can be released more frequently and consistently, with a lower risk of introducing problems into production.
+
+## 2. Continuous Integration vs. Continuous Deployment
+
+Continuous Integration (CI) is the process of regularly integrating code changes into a shared repository and automatically running builds and tests. This helps developers identify problems early before they affect the rest of the application.
+
+Continuous Deployment (CD) takes this process a step further by automatically deploying changes that successfully pass the required checks.
+
+The transition occurs once the code has been built, tested, and validated. CI ensures that the changes work, while CD handles releasing those changes into production.
+
+## 3. Tool Comparison
+
+I would recommend GitHub Actions for a small, budget-conscious startup that already uses GitHub.
+
+According to the article, GitHub Actions integrates directly with existing GitHub repositories and requires relatively little setup. Developers can configure their workflows without introducing an entirely separate platform.
+
+The article also highlights its free usage allowance, which can help smaller teams reduce operating costs. Additionally, its marketplace provides reusable actions that can simplify common testing and deployment tasks.
+
+These advantages make GitHub Actions a practical choice for a startup with limited resources.
+
+## 4. Flexibility vs. Simplicity
+
+Jenkins would be a better option for a larger company maintaining legacy applications on its own servers. The company might require custom build processes, specialized plugins, and greater control over its infrastructure.
+
+Jenkins allows developers to customize pipelines around these specific requirements. Although it requires more maintenance, that additional control could justify the cost for an organization with complex infrastructure and a dedicated DevOps team.
+
+## 5. Personal Connection
+
+While developing my capstone project, E-ZINE, I manually ran `npm run build` to verify that my React application could successfully build before deployment.
+
+A CI/CD pipeline could automate this process whenever changes are pushed to GitHub. GitHub Actions could install dependencies, run the build command, and prevent deployment if the build fails.
+
+This would reduce repetitive work, help identify errors earlier, and make the deployment process more consistent.
+
+## Reference
+
+Alex Aslam. *GitHub Actions vs. GitLab CI vs. Jenkins: Which CI/CD Tool Fits Your Stack?* DEV Community, May 14, 2025.
+
+https://dev.to/alex_aslam/github-actions-vs-gitlab-ci-vs-jenkins-which-cicd-tool-fits-your-stack-21d6
